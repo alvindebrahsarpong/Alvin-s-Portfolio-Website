@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080b12" />
+    <meta name="description" content="Alvin Debrah-Sarpong builds modern websites and mobile applications in Ghana." />
+    <meta property="og:title" content="Alvin Debrah-Sarpong — Software Developer" />
+    <meta property="og:description" content="Modern websites, mobile applications and practical digital solutions." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/og-image.svg" />
+    <title>Alvin Debrah-Sarpong — Software Developer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <header class="nav-wrap">
+      <nav class="nav shell" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Go to home">
+          <span class="brand-mark">AD</span>
+          <span class="brand-name">Alvin<span>.</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a class="active" href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-grid shell">
+          <div class="hero-copy">
+            <p class="eyebrow reveal"><span class="status-dot"></span> Available for projects</p>
+            <h1 class="reveal">ALVIN<br /><span>DEBRAH-SARPONG</span></h1>
+            <p class="hero-role reveal">Software Developer <i></i> Building Modern Websites &amp; Mobile Applications</p>
+            <p class="hero-lede reveal">I transform ideas into digital experiences that solve real problems and help businesses move forward.</p>
+            <div class="hero-actions reveal">
+              <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+              <a class="button button-secondary" href="#contact">Let's work together</a>
+            </div>
+            <div class="social-row reveal" aria-label="Social profiles">
+              <a id="linkedin-link" href="#" aria-label="LinkedIn" target="_blank" rel="noreferrer">in</a>
+              <a id="github-link" href="#" aria-label="GitHub" target="_blank" rel="noreferrer">GH</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" aria-label="Interactive software development visual">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="code-core">
+              <div class="code-top"><span></span><span></span><span></span><b>portfolio.ts</b></div>
+              <pre><code><em>const</em> developer = {
+  <strong>name</strong>: <q>"Alvin"</q>,
+  <strong>focus</strong>: [<q>"Web"</q>, <q>"Mobile"</q>],
+  <strong>mindset</strong>: <q>"Build & improve"</q>
+};</code></pre>
+            </div>
+            <div class="floating-chip chip-one"><span>AI</span></div>
+            <div class="floating-chip chip-two"><span>&lt;/&gt;</span></div>
+            <div class="floating-chip chip-three"><span>DB</span></div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Scroll to about"><span></span>Scroll</a>
+      </section>
+
+      <section id="about" class="section">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">01 / ABOUT</p>
+            <h2>Curious by nature.<br /><span>Building with purpose.</span></h2>
+          </div>
+          <div class="about-grid">
+            <div class="portrait-wrap reveal">
+              <div class="portrait-frame">
+                <img id="profile-image" src="assets/alvin-profile.jpg?v=20261228" alt="Alvin Debrah-Sarpong" />
+                <div class="portrait-label"><span></span> Based in Ghana</div>
+              </div>
+            </div>
+            <div class="about-copy reveal">
+              <p class="lead">I’m an Information Technology student exploring how thoughtful software can make everyday problems easier to solve.</p>
+              <p>My interests span software development, programming, networking and emerging technologies. I’m especially interested in building practical websites and applications, understanding how systems work behind the interface, and improving the quality of everything I create.</p>
+              <p>For me, development is more than writing code. It is listening carefully, choosing the right approach and turning an idea into something useful, dependable and clear.</p>
+              <div class="interest-pills">
+                <span>Artificial Intelligence</span><span>Software Engineering</span><span>Cybersecurity</span><span>Digital Innovation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section section-tinted">
+        <div class="shell">
+          <div class="section-heading split reveal">
+            <div><p class="eyebrow">02 / SERVICES</p><h2>What I can build<span>.</span></h2></div>
+            <p>Focused development services for useful, responsive and maintainable digital products.</p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card reveal"><span class="service-number">01</span><div class="service-icon">⌘</div><h3>Website Development</h3><p>Professional, responsive websites designed around clear communication and an excellent visitor experience.</p></article>
+            <article class="service-card reveal"><span class="service-number">02</span><div class="service-icon">◇</div><h3>E-commerce Development</h3><p>Structured storefront experiences that help businesses present products and support the path to purchase.</p></article>
+            <article class="service-card reveal"><span class="service-number">03</span><div class="service-icon">{ }</div><h3>Custom Web Applications</h3><p>Purpose-built web solutions that turn operational needs and user workflows into practical software.</p></article>
+            <article class="service-card reveal"><span class="service-number">04</span><div class="service-icon">▯</div><h3>Mobile Applications</h3><p>Modern Android and iOS application experiences built for usability and real-world use.</p></article>
+            <article class="service-card reveal"><span class="service-number">05</span><div class="service-icon">◎</div><h3>Backend &amp; Database</h3><p>Reliable data structures, application logic and database integrations that keep digital products working together.</p></article>
+            <article class="service-card reveal"><span class="service-number">06</span><div class="service-icon">⇄</div><h3>API Integration</h3><p>Connected systems and API integrations that enable applications to exchange data securely and efficiently.</p></article>
+            <article class="service-card reveal"><span class="service-number">07</span><div class="service-icon">✦</div><h3>AI-Powered Solutions</h3><p>Applied AI concepts that explore smarter search, assistance, discovery and personalised experiences.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="shell">
+          <div class="section-heading split reveal">
+            <div><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects with intent<span>.</span></h2></div>
+            <p>Implementation work and prototypes, presented clearly according to their current status.</p>
+          </div>
+          <div class="project-list">
+            <article class="project-card reveal">
+              <div class="project-visual possora-live-visual"><img src="assets/possora-cosmic-pathway.png" alt="Possora — Make possibility practical" loading="lazy" /></div>
+              <div class="project-info"><div class="project-meta"><span>Personal Development Platform</span><b>Website preview</b></div><h3>Possora</h3><p>A more human way to explore learning, careers and opportunities, with practical next steps. This preview does not yet offer account access or live listings.</p><div class="tech-list"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span></div><a class="project-link" href="http://localhost:3002/" target="_blank" rel="noreferrer">Visit Possora website <span>↗</span></a></div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-visual unpacxo-visual"><div class="learning-ui"><div class="learning-nav"></div><div class="learning-main"><span>AI learning companion</span><b>Learn with clarity.</b><div class="learning-lines"><i></i><i></i><i></i></div></div></div></div>
+              <div class="project-info"><div class="project-meta"><span>AI Product</span><b>Website preview</b></div><h3>Unpacxo</h3><p>An AI-powered intelligent learning platform exploring structured, conversational education experiences.</p><div class="tech-list"><span>Next.js</span><span>Supabase</span><span>AI SDK</span></div><a class="project-link" href="http://localhost:3000/" target="_blank" rel="noreferrer">Visit Unpacxo website <span>↗</span></a></div>
+            </article>
+            <article class="project-card reveal">
+              <div class="project-visual sarpify-visual"><div class="chat-ui"><div class="chat-head">Sarpify <span>●</span></div><div class="chat-message">Ask a question</div><div class="chat-answer">I can help you learn, step by step.</div><div class="chat-input">How does this work? <b>→</b></div></div></div>
+              <div class="project-info"><div class="project-meta"><span>AI Teaching Platform</span><b>Website preview</b></div><h3>Sarpify</h3><p>Thoughtful teaching tools for lesson planning, assessment creation and classroom resource organisation.</p><div class="tech-list"><span>Next.js</span><span>Supabase</span><span>TypeScript</span></div><a class="project-link" href="http://localhost:3001/" target="_blank" rel="noreferrer">Visit Sarpify website <span>↗</span></a></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section section-tinted">
+        <div class="shell">
+          <div class="section-heading reveal"><p class="eyebrow">04 / TECHNOLOGY</p><h2>Tools &amp; technologies<span>.</span></h2></div>
+          <div class="skills-layout reveal">
+            <div class="skill-group"><h3>Frontend</h3><div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Next.js</span></div></div>
+            <div class="skill-group"><h3>Backend</h3><div class="skill-tags"><span>Python</span><span>FastAPI</span><span>Node.js</span></div></div>
+            <div class="skill-group"><h3>Data</h3><div class="skill-tags"><span>MySQL</span><span>PostgreSQL</span><span>Supabase</span><span>Firebase</span></div></div>
+            <div class="skill-group"><h3>Practice</h3><div class="skill-tags"><span>C++</span><span>Git &amp; GitHub</span><span>API Integration</span><span>Responsive Design</span><span>Networking</span><span>AI</span><span>Cybersecurity</span></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="section">
+        <div class="shell">
+          <div class="section-heading reveal"><p class="eyebrow">05 / PROCESS</p><h2>How work moves forward<span>.</span></h2></div>
+          <div class="process-line reveal">
+            <article><span>01</span><h3>Discovery</h3><p>Understanding the business, objectives and challenges.</p></article>
+            <article><span>02</span><h3>Planning</h3><p>Establishing structure, requirements and user experience.</p></article>
+            <article><span>03</span><h3>Design</h3><p>Creating an intuitive and visually clear interface.</p></article>
+            <article><span>04</span><h3>Development</h3><p>Building the interface, application logic and integrations.</p></article>
+            <article><span>05</span><h3>Testing</h3><p>Checking functionality, responsiveness, security and performance.</p></article>
+            <article><span>06</span><h3>Deployment</h3><p>Launching and verifying that the finished product works.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="why" class="section section-tinted">
+        <div class="shell why-grid">
+          <div class="section-heading reveal"><p class="eyebrow">06 / WHY WORK WITH ME</p><h2>Focused on value<span>, not noise.</span></h2></div>
+          <div class="why-list reveal">
+            <div><span>01</span><p><b>Business-aware problem solving</b> — starting with the need behind the project.</p></div>
+            <div><span>02</span><p><b>Attention to detail</b> — refining interactions, structure and presentation.</p></div>
+            <div><span>03</span><p><b>User-centred thinking</b> — making products easier to understand and use.</p></div>
+            <div><span>04</span><p><b>Modern, accessible delivery</b> — responsive experiences and maintainable foundations.</p></div>
+            <div><span>05</span><p><b>Clear and continuous learning</b> — improving technical capability with every project.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="shell contact-grid">
+          <div class="contact-copy reveal">
+            <p class="eyebrow">07 / CONTACT</p>
+            <h2>Have an idea?<br /><span>Let’s build it.</span></h2>
+            <p>Share what you are working on and I’ll get back to you as soon as possible.</p>
+            <div class="contact-details">
+              <a id="email-link" href="#" class="contact-detail"><small>Email</small><b>Configure email address</b></a>
+              <a id="linkedin-detail" href="#" target="_blank" rel="noreferrer" class="contact-detail"><small>LinkedIn</small><b>View profile ↗</b></a>
+              <a id="github-detail" href="#" target="_blank" rel="noreferrer" class="contact-detail"><small>GitHub</small><b>View repositories ↗</b></a>
+              <div class="contact-detail"><small>Location</small><b>Ghana</b></div>
+            </div>
+          </div>
+          <form id="contact-form" class="contact-form reveal" novalidate>
+            <div class="form-row"><label>Full name<input name="name" autocomplete="name" required /></label><label>Email address<input name="email" type="email" autocomplete="email" required /></label></div>
+            <div class="form-row"><label>Company / organisation<input name="company" autocomplete="organization" /></label><label>Service required<select name="service" required><option value="">Select a service</option><option>Website Development</option><option>E-commerce Development</option><option>Custom Web Application</option><option>Mobile Application Development</option><option>Backend / Database Development</option><option>API Integration</option><option>AI-Powered Digital Solution</option></select></label></div>
+            <label>Project budget <small>(optional)</small><select name="budget"><option value="">Select a range</option><option>To be discussed</option><option>Small project</option><option>Medium project</option><option>Long-term engagement</option></select></label>
+            <label>Project description<textarea name="message" rows="5" required></textarea></label>
+            <div class="honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off" /></label></div>
+            <button class="button button-primary form-submit" type="submit">Send enquiry <span>↗</span></button>
+            <p id="form-status" class="form-status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="shell footer-grid">
+        <div><a class="brand footer-brand" href="#home"><span class="brand-mark">AD</span><span class="brand-name">Alvin<span>.</span></span></a><p>Software Developer<br />Web &amp; mobile applications</p></div>
+        <div class="footer-links"><b>Navigate</b><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+        <div class="footer-links"><b>Connect</b><a id="footer-linkedin" href="#" target="_blank" rel="noreferrer">LinkedIn</a><a id="footer-github" href="#" target="_blank" rel="noreferrer">GitHub</a><a id="footer-email" href="#">Email</a></div>
+      </div>
+      <div class="shell footer-bottom"><p>© <span id="year"></span> Alvin Debrah-Sarpong</p><button id="back-to-top" type="button">Back to top ↑</button></div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
