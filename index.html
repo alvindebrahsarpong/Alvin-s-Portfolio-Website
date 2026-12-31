@@ -17,9 +17,11 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <!-- Fixed visual layers remain behind the document while the page and navigation move above them. -->
     <div class="scroll-progress" aria-hidden="true"><span></span></div>
     <canvas id="particle-canvas" aria-hidden="true"></canvas>
 
+    <!-- The navigation is shared across all anchor sections and also becomes a dropdown on small screens. -->
     <header class="nav-wrap">
       <nav class="nav shell" aria-label="Primary navigation">
         <a class="brand" href="#home" aria-label="Go to home">
@@ -40,6 +42,7 @@
     </header>
 
     <main>
+      <!-- The code-window artwork is decorative; the content and calls to action remain fully usable without it. -->
       <section id="home" class="hero">
         <div class="hero-grid shell">
           <div class="hero-copy">
@@ -76,6 +79,7 @@
         <a class="scroll-cue" href="#about" aria-label="Scroll to about"><span></span>Scroll</a>
       </section>
 
+      <!-- About pairs the supplied profile portrait with a short introduction and the interests that guide the work. -->
       <section id="about" class="section">
         <div class="shell">
           <div class="section-heading reveal">
@@ -101,6 +105,7 @@
         </div>
       </section>
 
+      <!-- Service cards are intentionally static content: the portfolio is a presentation site rather than a booking system. -->
       <section id="services" class="section section-tinted">
         <div class="shell">
           <div class="section-heading split reveal">
@@ -119,6 +124,7 @@
         </div>
       </section>
 
+      <!-- Project previews communicate their maturity in text and badges instead of implying that every hosted demo is complete. -->
       <section id="projects" class="section">
         <div class="shell">
           <div class="section-heading split reveal">
@@ -142,6 +148,7 @@
         </div>
       </section>
 
+      <!-- Skills are grouped by discipline so the page can evolve independently of the project cards. -->
       <section id="skills" class="section section-tinted">
         <div class="shell">
           <div class="section-heading reveal"><p class="eyebrow">04 / TECHNOLOGY</p><h2>Tools &amp; technologies<span>.</span></h2></div>
@@ -154,6 +161,7 @@
         </div>
       </section>
 
+      <!-- The numbered process line uses the same content sequence across desktop and mobile layouts. -->
       <section id="process" class="section">
         <div class="shell">
           <div class="section-heading reveal"><p class="eyebrow">05 / PROCESS</p><h2>How work moves forward<span>.</span></h2></div>
@@ -168,6 +176,7 @@
         </div>
       </section>
 
+      <!-- This section lists the working principles behind the service and project choices shown above. -->
       <section id="why" class="section section-tinted">
         <div class="shell why-grid">
           <div class="section-heading reveal"><p class="eyebrow">06 / WHY WORK WITH ME</p><h2>Focused on value<span>, not noise.</span></h2></div>
@@ -181,6 +190,7 @@
         </div>
       </section>
 
+      <!-- The contact form is enhanced by config.js: it uses a configured email or endpoint while retaining a clear fallback. -->
       <section id="contact" class="section contact-section">
         <div class="shell contact-grid">
           <div class="contact-copy reveal">
@@ -207,6 +217,7 @@
       </section>
     </main>
 
+    <!-- The footer repeats the key navigation and social destinations for visitors who reach the page end. -->
     <footer>
       <div class="shell footer-grid">
         <div><a class="brand footer-brand" href="#home"><span class="brand-mark">AD</span><span class="brand-name">Alvin<span>.</span></span></a><p>Software Developer<br />Web &amp; mobile applications</p></div>
@@ -216,6 +227,7 @@
       <div class="shell footer-bottom"><p>© <span id="year"></span> Alvin Debrah-Sarpong</p><button id="back-to-top" type="button">Back to top ↑</button></div>
     </footer>
 
+    <!-- config.js must load first so script.js can read window.PORTFOLIO_CONFIG. -->
     <script src="config.js"></script>
     <script src="script.js"></script>
   </body>

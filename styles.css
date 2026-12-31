@@ -1,4 +1,11 @@
+/* Theme and layout tokens centralize the dark palette and repeated visual measurements. */
 :root{--bg:#080b12;--panel:#0d111b;--panel-2:#111724;--text:#f4f7fb;--muted:#9aa3b4;--line:rgba(255,255,255,.09);--blue:#39a7ff;--cyan:#71d9ff;--violet:#8b78ff;--radius:22px}
+/*
+  Rules follow the page from shared layout and hero styles through content cards,
+  contact, and footer. Responsive overrides at the end progressively adapt the
+  same components for tablet, phone, and reduced-motion preferences.
+*/
+/* Base styles keep the document edge-to-edge and prevent decorative effects from creating horizontal overflow. */
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;overflow-x:hidden}
@@ -10,6 +17,7 @@ button,input,select,textarea{font:inherit}
 .section-tinted{background:linear-gradient(180deg,rgba(255,255,255,.018),rgba(255,255,255,.006));border-block:1px solid rgba(255,255,255,.035)}
 .scroll-progress{position:fixed;top:0;left:0;width:100%;height:2px;z-index:100}.scroll-progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--violet))}
 #particle-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;opacity:.34;z-index:-1}
+/* Navigation and hero: glass surfaces and layered decorative artwork establish the header/intro composition. */
 .nav-wrap{position:fixed;z-index:50;top:18px;left:0;width:100%}.nav{height:68px;border:1px solid var(--line);border-radius:16px;background:rgba(8,11,18,.72);backdrop-filter:blur(18px);display:flex;align-items:center;justify-content:space-between;padding:0 14px 0 18px}
 .brand{display:flex;align-items:center;gap:10px}.brand-mark{width:38px;height:38px;border:1px solid rgba(113,217,255,.38);border-radius:50%;display:grid;place-items:center;font-family:"Manrope";font-size:12px;font-weight:800;background:linear-gradient(135deg,rgba(57,167,255,.18),rgba(139,120,255,.08))}
 .brand-name{font-family:"Manrope";font-size:18px;font-weight:800}.brand-name span{color:var(--cyan)}
